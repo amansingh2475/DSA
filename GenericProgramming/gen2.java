@@ -1,4 +1,4 @@
-package DSA.GenericProgramming;
+package GenericProgramming;
 public class gen2 {
     
     // <T> before return type indicates that T is a generic type parameter
