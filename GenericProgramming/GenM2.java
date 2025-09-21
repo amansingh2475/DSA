@@ -1,5 +1,5 @@
 package GenericProgramming;
-public class gen2 {
+public class GenM2 {
     
     // <T> before return type indicates that T is a generic type parameter
     static<T> void genPrint(T t){
