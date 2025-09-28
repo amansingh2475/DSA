@@ -1,6 +1,6 @@
 package Arrays.ArrayList;
 import java.util.*;
-public class newCollectionFromExisting {
+public class AL2newCollectionFromExisting {
     public static void main (String[] args){
         ArrayList<Integer> aList=new ArrayList<Integer>();
         aList.add(1);
