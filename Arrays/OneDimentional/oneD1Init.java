@@ -15,6 +15,7 @@ public class oneD1Init {
         }
         System.out.println("Length of the array is: "+a.length);
         System.out.println(a);
+        sc.close();
     }
     public static void main(String[] args){
         oneD1Init obj=new oneD1Init();

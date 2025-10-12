@@ -14,7 +14,7 @@ public class AL12BulkOperation {
 
         // Get the array.
         Integer ia[] = new Integer[al.size()];
-        ia = al.toArray(ia);
+        al.toArray(ia);
 
         // Object[] ia = al.toArray(); Alternatively
         int sum = 0;

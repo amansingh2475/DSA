@@ -31,7 +31,8 @@ public class AL6Deletion {
         // Remove all the elements that satisfy the given predicate
         langs.removeIf(new Predicate<String>() {@Override
         public boolean test(String s) {
-        return s.startsWith("C");}});
+            return s.startsWith("C");
+        }});
         /*The above removeIf can also be written using lambda expression
          * like this: langs.removeIf(s->s.startsWith("C"));
          */

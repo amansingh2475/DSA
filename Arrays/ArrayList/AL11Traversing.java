@@ -16,8 +16,7 @@ public class AL11Traversing {
         System.out.println("\n=== Iterate using an iterator() ===");
         Iterator<String> tvShowIterator = tvShows.iterator();
         while (tvShowIterator.hasNext()) {
-            String tvShow= tvShowIterator.next();
-            System.out.println(tvShow);
+            System.out.println(tvShowIterator.next());
         }
 
         System.out.println("\nTraversing usingiterator() and forEachRemaining()");

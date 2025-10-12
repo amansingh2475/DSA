@@ -12,6 +12,6 @@ public class declaration {
         double a[][]={{1.1,2.2},{4.4,5.5},null,{5.5,5.6},null};
         a[4]=new double[66];
         a[4][65]=10.0;
-        Object[] objects={x,args,isPrime,fib,b,a};
+        Object[] objects={x,args,isPrime,fib,b,a};   
     }
 }
