@@ -2,7 +2,7 @@ package Arrays.ArrayList;
 
 import java.util.ArrayList;
 import java.util.function.Predicate;
-public class AL6Deletion {
+public class AL06Deletion {
     public static void main(String[] args) {
         ArrayList<String> langs= new ArrayList<String>();
         // Add elements into the collection

@@ -1,7 +1,7 @@
 package Arrays.ClassArray;
 
 import java.util.Arrays;
-public class CA6RangeCopyArrays {
+public class CA06RangeCopyArrays {
     public static void main(String[] args){
         int intArr[] = { 10, 20, 15, 22, 35}; // Get an array of int
         // To print the elements in one line

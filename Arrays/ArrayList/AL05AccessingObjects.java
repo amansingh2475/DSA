@@ -1,6 +1,6 @@
 package Arrays.ArrayList;
 import java.util.*;
-public class AL5AccessingObjects {
+public class AL05AccessingObjects {
     public static void main(String args[]){
         ArrayList<String> sports=new ArrayList<>();
         System.out.println("Is sports list empty: "+sports.isEmpty());

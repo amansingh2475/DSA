@@ -1,7 +1,7 @@
 package Arrays.ArrayList;
 
 import java.util.*;
-public class AL9SortArrayList {
+public class AL09SortArrayList {
     public static void main(String[] args) {
         List<String> names = new ArrayList<>();
         names.add("Lisa");

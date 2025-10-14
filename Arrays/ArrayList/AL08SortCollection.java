@@ -2,7 +2,7 @@ package Arrays.ArrayList;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-public class AL8SortCollection {
+public class AL08SortCollection {
     public static void main(String[] args) {
         List<Integer> numbers = new ArrayList<Integer>();
         numbers.add(13);

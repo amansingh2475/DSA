@@ -11,7 +11,7 @@ class Person{
         System.out.println("Name: "+name+", Age: "+age);
     }
 }
-public class AL3withUDObjects {
+public class AL03withUDObjects {
     public static void main(String[] args){
         ArrayList<Person> people=new ArrayList<Person>();
         people.add(new Person("Aman",20));

@@ -2,7 +2,7 @@ package Arrays.ArrayList;
 
 import java.util.ArrayList;
 
-public class AL7Searching {
+public class AL07Searching {
     public static void main(String[] args) {
         ArrayList<String> names = new ArrayList<String>();
         names.add("John");

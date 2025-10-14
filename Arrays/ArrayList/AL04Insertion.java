@@ -1,7 +1,7 @@
 package Arrays.ArrayList;
 
 import java.util.*;;
-public class AL4Insertion
+public class AL04Insertion
 {
     public static void main(String args[])
     {
